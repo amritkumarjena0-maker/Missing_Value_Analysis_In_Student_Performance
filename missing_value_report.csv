@@ -1,0 +1,7 @@
+Column_Name,Missing_Count,Missing_Percentage,Data_Type
+Student_ID,0,0.0,int64
+Name,0,0.0,str
+Maths,0,0.0,float64
+Science,0,0.0,float64
+English,0,0.0,float64
+Attendance,0,0.0,float64
